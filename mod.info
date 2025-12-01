@@ -1,0 +1,7 @@
+name = Not Only Sleep (Respawn on Bed)
+id = NotOnlySleep
+description = Allow respawn on bed
+poster=NotOnlySleep.png
+icon=NotOnlySleepICON.png
+modversion= 1.0
+pzversion=41.78,42.0

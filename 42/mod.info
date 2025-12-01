@@ -1,0 +1,6 @@
+name = NotOnlySleep
+id = NotOnlySleep
+description = Allow respawn on bed
+poster=NotOnlySleep.png
+icon=NotOnlySleepICON.png
+versionMin=42
